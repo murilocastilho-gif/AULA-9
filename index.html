@@ -1,12 +1,119 @@
-<html lang="en">
+<!DOCTYPE html>
+<html lang="pt-br">
 <head>
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>Formulários em HTML</title>
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
-    
+
+<div class="container">
+
+    <h1>📋 Formulários em HTML</h1>
+
+    <!-- 1. Conceito -->
+    <div class="section">
+        <h2>1. Conceito de Formulários</h2>
+        <div class="box">
+            <p>Formulários em HTML são usados para coletar dados dos usuários.</p>
+            <ul>
+                <li>Login</li>
+                <li>Cadastro</li>
+                <li>Envio de informações</li>
+            </ul>
+        </div>
+    </div>
+
+    <!-- 2. Form -->
+    <div class="section">
+        <h2>2. Tag &lt;form&gt;</h2>
+        <div class="box">
+            <p>A tag &lt;form&gt; agrupa os campos e envia os dados.</p>
+
+            <ul>
+                <li><strong>action:</strong> destino dos dados</li>
+                <li><strong>method:</strong> GET ou POST</li>
+            </ul>
+
+            <p><strong>GET:</strong> dados aparecem na URL</p>
+            <p><strong>POST:</strong> envio mais seguro</p>
+
+<code>
+&lt;form action="processa.php" method="POST"&gt;
+&lt;/form&gt;
+</code>
+        </div>
+    </div>
+
+    <!-- 3. Elementos -->
+    <div class="section">
+        <h2>3. Elementos</h2>
+
+        <div class="box">
+            <p><strong>&lt;input&gt;</strong></p>
+<code>
+&lt;input type="text"&gt;
+&lt;input type="email"&gt;
+&lt;input type="password"&gt;
+</code>
+
+            <p><strong>&lt;label&gt;</strong></p>
+<code>
+&lt;label&gt;Nome&lt;/label&gt;
+</code>
+
+            <p><strong>&lt;textarea&gt;</strong></p>
+<code>
+&lt;textarea&gt;&lt;/textarea&gt;
+</code>
+
+            <p><strong>&lt;select&gt;</strong></p>
+<code>
+&lt;select&gt;
+  &lt;option&gt;Opção&lt;/option&gt;
+&lt;/select&gt;
+</code>
+
+            <p><strong>&lt;button&gt;</strong></p>
+<code>
+&lt;button&gt;Enviar&lt;/button&gt;
+</code>
+        </div>
+    </div>
+
+    <!-- Exemplo -->
+    <div class="section">
+        <h2>📌 Exemplo de Formulário</h2>
+
+        <form>
+            <label>Nome</label>
+            <input type="text" placeholder="Digite seu nome" required>
+
+            <label>Email</label>
+            <input type="email" placeholder="Digite seu email" required>
+
+            <label>Senha</label>
+            <input type="password" required>
+
+            <label>Idade</label>
+            <input type="number">
+
+            <label>Mensagem</label>
+            <textarea></textarea>
+
+            <label>Curso</label>
+            <select>
+                <option>HTML</option>
+                <option>CSS</option>
+                <option>JavaScript</option>
+            </select>
+
+            <button type="submit">Enviar</button>
+        </form>
+    </div>
+
+</div>
+
 </body>
 </html>
